@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LPR-Skinbuddy | La Roche-Posay Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#landing" aria-label="LPR-Skinbuddy home">
+        <span class="brand-mark">LRP</span>
+        <span>
+          <strong>LPR-Skinbuddy</strong>
+          <small>La Roche-Posay Dermatology Service</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#landing">Overview</a>
+        <a href="#scan">AI Scan</a>
+        <a href="#dashboard">Skin Profile</a>
+        <a href="#alert">Guardian Alert</a>
+        <a href="#report">28-Day Report</a>
+      </nav>
+      <a class="nav-cta" href="#scan">Start Scan</a>
+    </header>
+
+    <aside class="journey-rail" aria-label="Demo journey">
+      <a class="active" href="#landing"><span>01</span>Value</a>
+      <a href="#scan"><span>02</span>Scan</a>
+      <a href="#dashboard"><span>03</span>Profile</a>
+      <a href="#alert"><span>04</span>Alert</a>
+      <a href="#report"><span>05</span>Improve</a>
+    </aside>
+
+    <nav class="mobile-tabbar" aria-label="Mobile demo journey">
+      <a class="active" href="#landing"><span>Home</span></a>
+      <a href="#scan"><span>Scan</span></a>
+      <a href="#dashboard"><span>Profile</span></a>
+      <a href="#alert"><span>Alert</span></a>
+      <a href="#report"><span>Report</span></a>
+    </nav>
+
+    <aside class="guardian-assistant" aria-live="polite">
+      <button class="assistant-toggle" type="button" aria-label="Open AI Guardian assistant">
+        <span>AI</span>
+      </button>
+      <div class="assistant-card">
+        <div class="assistant-head">
+          <span class="assistant-dot"></span>
+          <strong>AI Guardian</strong>
+        </div>
+        <p id="assistant-message">
+          我会根据你的扫描、趋势和预警，给出温和、可执行的肌肤维稳建议。
+        </p>
+        <div class="assistant-chips">
+          <button type="button" data-assistant="risk">解释风险</button>
+          <button type="button" data-assistant="routine">今晚护理</button>
+          <button type="button" data-assistant="brand">理肤泉方案</button>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <section class="hero section" id="landing">
+        <div class="hero-copy">
+          <div class="clinical-lockup">
+            <span>LA ROCHE-POSAY</span>
+            <small>Dermatology meets AI care</small>
+          </div>
+          <p class="eyebrow">Clinical Beauty Intelligence</p>
+          <h1>LPR-Skinbuddy</h1>
+          <p class="slogan">Your skin's early warning system.</p>
+          <p class="hero-text">
+            从一次性测肤升级为长期肌肤健康管理：持续记录、AI分析、风险预测、主动干预、长期改善。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#scan">Start AI Skin Scan</a>
+            <a class="button secondary" href="#dashboard">View Demo Dashboard</a>
+          </div>
+          <div class="hero-proof">
+            <span>Dermatology inspired</span>
+            <span>Sensitive skin focused</span>
+            <span>AI risk prediction</span>
+            <span>Barrier repair logic</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="AI skin analysis preview">
+          <img src="assets/ai-skin-guardian-hero.png" alt="AI skin scan clinical preview" />
+          <div class="floating-card score-card">
+            <small>Skin Health Score</small>
+            <strong>78</strong>
+            <span>Stable with mild risk</span>
+          </div>
+          <div class="floating-card alert-card">
+            <small>Next 48 Hours</small>
+            <strong>Barrier Stress</strong>
+            <span>Medium risk detected</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="value-strip" aria-label="Core value">
+        <article>
+          <span>01</span>
+          <h2>Continuous Skin Record</h2>
+          <p>把拍照、生活习惯和肌肤变化沉淀为个人数字档案。</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>AI Risk Prediction</h2>
+          <p>识别爆痘、泛红和屏障波动的早期信号。</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2>Personalized Intervention</h2>
+          <p>用温和、清晰、可执行的护理模式提前干预。</p>
+        </article>
+      </section>
+
+      <section class="demo-flow" aria-label="Product journey">
+        <div>
+          <p class="eyebrow">Demo Journey</p>
+          <h2>从“测一下”变成“长期陪伴”</h2>
+        </div>
+        <ol>
+          <li><strong>Scan</strong><span>AI识别肌肤信号</span></li>
+          <li><strong>Profile</strong><span>沉淀个人肌肤档案</span></li>
+          <li><strong>Predict</strong><span>提前发现风险趋势</span></li>
+          <li><strong>Intervene</strong><span>进入护理计划</span></li>
+          <li><strong>Improve</strong><span>28天复盘改善</span></li>
+        </ol>
+      </section>
+
+      <section class="section scan-section" id="scan">
+        <div class="section-heading">
+          <p class="eyebrow">AI Skin Scan</p>
+          <h2>上传照片，生成肌肤数字档案</h2>
+          <p>Demo 模拟 AI 视觉识别流程，让评委看到“专业分析正在发生”。</p>
+        </div>
+
+        <div class="scan-layout">
+          <div class="scan-stage">
+            <div class="scan-steps">
+              <span class="active">Upload</span>
+              <span>Detect</span>
+              <span>Analyze</span>
+              <span>Profile</span>
+            </div>
+            <div class="face-frame">
+              <img src="assets/ai-skin-guardian-hero.png" alt="Demo scan face" />
+              <div class="scan-status-pill" id="scan-status-pill">Ready</div>
+              <div class="scan-line"></div>
+              <div class="face-outline"></div>
+              <button class="zone zone-forehead" data-zone="Forehead oiliness: 61">T-zone oil</button>
+              <button class="zone zone-cheek" data-zone="Cheek redness: 58">Redness</button>
+              <button class="zone zone-chin" data-zone="Chin acne risk: 72">Acne risk</button>
+              <button class="zone zone-barrier" data-zone="Barrier stability: 71">Barrier</button>
+              <div class="zone-tooltip" id="zone-tooltip">点击检测点查看 AI 解释</div>
+            </div>
+            <div class="upload-panel">
+              <div>
+                <strong>Upload a clear front-facing photo</strong>
+                <span id="upload-state">Ready for AI analysis</span>
+              </div>
+              <button class="button primary" id="scan-button" type="button">Use Demo Image</button>
+            </div>
+          </div>
+
+          <aside class="analysis-panel">
+            <h3>Analysis Process</h3>
+            <ul class="analysis-list">
+              <li class="pending">Detecting facial zones</li>
+              <li class="pending">Mapping redness distribution</li>
+              <li class="pending">Analyzing acne-prone areas</li>
+              <li class="pending">Evaluating barrier stability</li>
+              <li class="pending">Generating skin profile</li>
+            </ul>
+            <div class="scan-result" id="scan-result">
+              <small>AI preliminary insight</small>
+              <p>点击 “Use Demo Image” 后生成扫描结果。</p>
+              <a class="button secondary disabled" href="#dashboard">View My Skin Profile</a>
+            </div>
+            <div class="profile-created" id="profile-created">
+              <strong>Skin Profile Created</strong>
+              <span>5 core indicators saved to Mia's skin record.</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section dashboard-section" id="dashboard">
+        <div class="dashboard-header">
+          <div>
+            <p class="eyebrow">Skin Profile Dashboard</p>
+            <h2>Mia, 21 的个人肌肤数字档案</h2>
+          </div>
+          <div class="profile-tags">
+            <span>Sensitive</span>
+            <span>Acne-prone</span>
+            <span>Day 12</span>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="score-panel">
+            <div class="ring" style="--score: 78">
+              <span>78</span>
+            </div>
+            <h3>Skin Health Score</h3>
+            <p>Stable with mild risk. 今日较昨日下降 3 分。</p>
+            <div class="score-scale">
+              <span>Stress</span>
+              <span>Stable</span>
+              <span>Optimal</span>
+            </div>
+          </article>
+
+          <div class="metrics-grid">
+            <button class="metric-card active" data-metric="acne" type="button">
+              <span>Acne Index</span>
+              <strong>42</strong>
+              <small>Moderate risk</small>
+            </button>
+            <button class="metric-card" data-metric="redness" type="button">
+              <span>Redness Index</span>
+              <strong>58</strong>
+              <small>Rising</small>
+            </button>
+            <button class="metric-card" data-metric="barrier" type="button">
+              <span>Barrier Health</span>
+              <strong>71</strong>
+              <small>Needs repair</small>
+            </button>
+            <button class="metric-card" data-metric="oil" type="button">
+              <span>Oil Stability</span>
+              <strong>64</strong>
+              <small>Unbalanced T-zone</small>
+            </button>
+          </div>
+
+          <article class="chart-panel">
+            <div class="panel-title">
+              <h3 id="chart-title">Acne Index Trend</h3>
+              <div class="toggle">
+                <button class="active range-toggle" data-range="7" type="button">7D</button>
+                <button class="range-toggle" data-range="28" type="button">28D</button>
+              </div>
+            </div>
+            <div class="line-chart" id="line-chart" aria-label="Historical trend chart"></div>
+          </article>
+
+          <article class="forecast-panel">
+            <h3>Risk Forecast Calendar</h3>
+            <div class="forecast-days">
+              <span class="low">Mon<small>Low</small></span>
+              <span class="mid">Tue<small>Med</small></span>
+              <span class="high">Wed<small>High</small></span>
+              <span class="mid">Thu<small>Med</small></span>
+              <span class="low">Fri<small>Low</small></span>
+              <span class="low">Sat<small>Low</small></span>
+              <span class="mid">Sun<small>Med</small></span>
+            </div>
+          </article>
+
+          <article class="zone-map-panel">
+            <h3>Facial Zone Map</h3>
+            <div class="zone-map">
+              <button data-area="Forehead: oil stability is improving" type="button">Forehead</button>
+              <button data-area="Cheeks: redness is rising 12%" type="button">Cheeks</button>
+              <button data-area="Nose: T-zone oil is unstable" type="button">Nose</button>
+              <button data-area="Chin: acne risk is highest" type="button">Chin</button>
+            </div>
+            <p id="zone-detail">Chin: acne risk is highest</p>
+          </article>
+
+          <article class="ai-insight">
+            <small>AI Guardian Insight</small>
+            <h3>48小时维稳建议已生成</h3>
+            <p>Your redness index has increased by 12% in the past 3 days. Low sleep duration may be linked to increased chin acne risk.</p>
+            <a class="button primary" href="#alert">Open Guardian Alert</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alert-section" id="alert">
+        <div class="section-heading">
+          <p class="eyebrow">LPR-Skinbuddy Alert</p>
+          <h2>主动预警，而不是问题出现后再补救</h2>
+          <p>AI 将肌肤数据、环境变化和生活记录转化为可解释的风险提醒。</p>
+        </div>
+
+        <div class="alert-grid">
+          <article class="risk-card">
+            <small>Next 48 Hours</small>
+            <h3>Barrier Stress Risk Detected</h3>
+            <div class="risk-meter">
+              <span>72%</span>
+            </div>
+            <p>Your skin may enter a sensitive and redness-prone state within the next 48 hours.</p>
+          </article>
+
+          <article class="cause-card">
+            <h3>Risk Cause Breakdown</h3>
+            <div class="cause-row">
+              <span>Sleep below 6h for 2 days</span>
+              <meter min="0" max="100" value="82"></meter>
+            </div>
+            <div class="cause-row">
+              <span>Humidity dropped by 18%</span>
+              <meter min="0" max="100" value="68"></meter>
+            </div>
+            <div class="cause-row">
+              <span>Redness index increased 12%</span>
+              <meter min="0" max="100" value="74"></meter>
+            </div>
+            <div class="cause-row">
+              <span>Barrier score decreased 7 pts</span>
+              <meter min="0" max="100" value="71"></meter>
+            </div>
+          </article>
+
+          <article class="reminder-card">
+            <small>AI Reminder</small>
+            <p>Your skin is showing early signs of stress. Tonight, keep your routine simple and focus on calming repair.</p>
+          </article>
+
+          <article class="action-card">
+            <h3>48-Hour Barrier Rescue</h3>
+            <label><input type="checkbox" checked /> Pause exfoliating acids</label>
+            <label><input type="checkbox" checked /> Use gentle cleanser</label>
+            <label><input type="checkbox" /> Apply barrier repair cream</label>
+            <label><input type="checkbox" /> Avoid heavy base makeup tomorrow</label>
+            <button class="button primary" type="button">Start Recovery Mode</button>
+          </article>
+
+          <article class="product-card">
+            <h3>La Roche-Posay Care Plan</h3>
+            <p class="product-intro">不是商品推荐，而是基于风险原因生成的 48 小时护理计划。</p>
+            <div class="product-list">
+              <div class="care-step">
+                <span class="step-badge">01</span>
+                <strong>Cicaplast Baume B5</strong>
+                <span>Why: 泛红上升 + 屏障分下降，优先舒缓修护。</span>
+              </div>
+              <div class="care-step">
+                <span class="step-badge">02</span>
+                <strong>Toleriane Sensitive</strong>
+                <span>Why: 简化护肤步骤，降低敏感期刺激。</span>
+              </div>
+              <div class="care-step">
+                <span class="step-badge">03</span>
+                <strong>Anthelios Sunscreen</strong>
+                <span>Why: 恢复期加强日间防护，减少外界压力。</span>
+              </div>
+            </div>
+            <button class="button secondary" type="button">Add to My Care Plan</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section report-section" id="report">
+        <div class="report-header">
+          <div>
+            <p class="eyebrow">28-Day Improvement Report</p>
+            <h2>长期关系价值：让改善被看见</h2>
+          </div>
+          <span>June 1 - June 28</span>
+        </div>
+
+        <div class="report-grid">
+          <article class="before-after">
+            <h3>Before / After</h3>
+            <div class="comparison">
+              <img src="assets/ai-skin-guardian-hero.png" alt="Before after skin comparison" />
+              <div class="after-mask"></div>
+              <div class="compare-divider" id="compare-divider"></div>
+              <input id="compare-slider" type="range" min="25" max="75" value="52" aria-label="Before after slider" />
+              <span class="label before">Day 1</span>
+              <span class="label after">Day 28</span>
+              <span class="improve-tag tag-redness">Redness -43%</span>
+              <span class="improve-tag tag-barrier">Barrier +28 pts</span>
+            </div>
+          </article>
+
+          <article class="improvement-card">
+            <h3>Data Improvements</h3>
+            <div class="delta-row"><span>Skin Health Score</span><strong>62 -> 84</strong></div>
+            <div class="delta-row"><span>Redness Index</span><strong>68 -> 39</strong></div>
+            <div class="delta-row"><span>Acne Risk</span><strong>57 -> 31</strong></div>
+            <div class="delta-row"><span>Barrier Health</span><strong>48 -> 76</strong></div>
+            <div class="delta-row"><span>Oil Stability</span><strong>52 -> 70</strong></div>
+          </article>
+
+          <article class="timeline-card">
+            <h3>28-Day Timeline</h3>
+            <ol>
+              <li><strong>Day 1</strong><span>Initial scan and profile created</span></li>
+              <li><strong>Day 7</strong><span>Redness risk alert triggered</span></li>
+              <li><strong>Day 14</strong><span>Barrier recovery mode started</span></li>
+              <li><strong>Day 21</strong><span>Acne risk decreased</span></li>
+              <li><strong>Day 28</strong><span>Skin stability improved</span></li>
+            </ol>
+          </article>
+
+          <article class="weekly-chart-card">
+            <div class="panel-title">
+              <h3>Weekly Improvement Curve</h3>
+              <span>4-week progress</span>
+            </div>
+            <div class="mini-chart" id="weekly-chart" aria-label="Weekly improvement chart"></div>
+          </article>
+
+          <article class="summary-card">
+            <small>AI Summary</small>
+            <h3>你的屏障稳定性和泛红控制有明显改善</h3>
+            <p>Over the past 28 days, your skin showed clear improvement in barrier stability and redness control. The most effective routine was the simplified repair routine used during Week 2.</p>
+            <button class="button secondary" type="button">Generate Next 28-Day Plan</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
